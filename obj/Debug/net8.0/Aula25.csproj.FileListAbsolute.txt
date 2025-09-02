@@ -1,0 +1,14 @@
+C:\Visual Studio\C#Projects\Aula25\bin\Debug\net8.0\Aula25.exe
+C:\Visual Studio\C#Projects\Aula25\bin\Debug\net8.0\Aula25.deps.json
+C:\Visual Studio\C#Projects\Aula25\bin\Debug\net8.0\Aula25.runtimeconfig.json
+C:\Visual Studio\C#Projects\Aula25\bin\Debug\net8.0\Aula25.dll
+C:\Visual Studio\C#Projects\Aula25\bin\Debug\net8.0\Aula25.pdb
+C:\Visual Studio\C#Projects\Aula25\obj\Debug\net8.0\Aula25.GeneratedMSBuildEditorConfig.editorconfig
+C:\Visual Studio\C#Projects\Aula25\obj\Debug\net8.0\Aula25.AssemblyInfoInputs.cache
+C:\Visual Studio\C#Projects\Aula25\obj\Debug\net8.0\Aula25.AssemblyInfo.cs
+C:\Visual Studio\C#Projects\Aula25\obj\Debug\net8.0\Aula25.csproj.CoreCompileInputs.cache
+C:\Visual Studio\C#Projects\Aula25\obj\Debug\net8.0\Aula25.dll
+C:\Visual Studio\C#Projects\Aula25\obj\Debug\net8.0\refint\Aula25.dll
+C:\Visual Studio\C#Projects\Aula25\obj\Debug\net8.0\Aula25.pdb
+C:\Visual Studio\C#Projects\Aula25\obj\Debug\net8.0\Aula25.genruntimeconfig.cache
+C:\Visual Studio\C#Projects\Aula25\obj\Debug\net8.0\ref\Aula25.dll
